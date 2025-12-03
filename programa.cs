@@ -1,1 +1,2 @@
- console.writeline("hola");
+ console.writeLine("hola");
+ console.writeLine("agregado");
